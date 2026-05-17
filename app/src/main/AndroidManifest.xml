@@ -24,13 +24,14 @@
         android:theme="@style/Theme.MediaLearn"
         tools:targetApi="31">
         <activity
+            android:name=".MediaCodecVideoDecodeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MediaExtractorActivity"
+            android:exported="true" />
+        <activity
             android:name=".CameraXActivity"
             android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".h265Activity"
@@ -89,12 +90,12 @@
             android:name=".MainActivity"
             android:exported="true">
 
-            <!-- <intent-filter> -->
-            <!-- <action android:name="android.intent.action.MAIN" /> -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
 
 
-            <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
-            <!-- </intent-filter> -->
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
         </activity>
     </application>
 

@@ -1,5 +1,19 @@
 <resources>
     <string name="app_name">MediaLearn</string>
+    <string name="home_title">MediaLearn 学习目录</string>
+    <string name="home_subtitle">按音视频链路逐步学习：采集、封装、解码、渲染，再演进到 Clean Architecture 播放器。</string>
+    <string name="h26x_title">H.264 / H.265 码流学习</string>
+    <string name="h26x_intro">本页先学习编码格式、Android 编解码能力和 Annex-B NALU 结构，再进入后续的 MediaCodec 实时编码。</string>
+    <string name="h26x_section_lessons">核心知识点</string>
+    <string name="h26x_section_capability">本机 MediaCodec 能力</string>
+    <string name="h26x_section_nal">Annex-B NALU 样例解析</string>
+    <string name="media_extractor_title">MediaExtractor 容器与轨道</string>
+    <string name="media_extractor_intro">本页用系统解封装 API 读取本地媒体文件，先看清容器、轨道、编码格式和 sample 时间戳。</string>
+    <string name="media_extractor_pick_file">选择媒体文件</string>
+    <string name="media_codec_video_decode_title">MediaCodec 视频解码</string>
+    <string name="media_codec_video_decode_intro">本页把 MediaExtractor 拆出来的视频 sample 喂给 MediaCodec，让系统解码器把画面渲染到 SurfaceView。</string>
+    <string name="media_codec_video_decode_pick_file">选择视频文件并解码</string>
+    <string name="media_codec_video_decode_stop">停止解码</string>
 
         <string name="take_photo">Take Photo</string>
         <string name="start_capture">Start Capture</string>

@@ -2,4 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="home_background">#F7F8FA</color>
+    <color name="home_card_background">#FFFFFFFF</color>
+    <color name="home_card_stroke">#DDE2E8</color>
+    <color name="home_text_primary">#1F2933</color>
+    <color name="home_text_secondary">#596674</color>
+    <color name="home_status_next">#0F766E</color>
+    <color name="home_status_ready">#4B5563</color>
 </resources>
